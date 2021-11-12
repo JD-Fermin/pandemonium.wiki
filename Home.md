@@ -3,7 +3,7 @@ Welcome to the pandemonium wiki!
 
 Pandemonium live
 
-- MVP List
+- [MVP List](https://github.com/JD-Fermin/pandemonium/wiki/mvp-list)
 - Schema
 - Sample State
 - Frontend routes and components
