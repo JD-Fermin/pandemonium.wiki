@@ -5,6 +5,6 @@ Pandemonium live
 
 - [MVP List](https://github.com/JD-Fermin/pandemonium/wiki/mvp-list)
 - [Schema](https://github.com/JD-Fermin/pandemonium/wiki/schema)
-- Sample State
+- [Sample State](https://github.com/JD-Fermin/pandemonium/wiki/sample-state)
 - Frontend routes and components
 - Backend routes
