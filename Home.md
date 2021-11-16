@@ -7,4 +7,4 @@ Pandemonium live
 - [Schema](https://github.com/JD-Fermin/pandemonium/wiki/schema)
 - [Sample State](https://github.com/JD-Fermin/pandemonium/wiki/sample-state)
 - Frontend routes and components
-- Backend routes
+- [Backend routes](https://github.com/JD-Fermin/pandemonium/wiki/backend-routes)
