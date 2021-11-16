@@ -16,4 +16,4 @@
 + ChannelHeader
 
 ### Only `/login` and `/signup` available for logged out users 
-### All other routes require an logged in user 
+### All other routes require a logged in user 
