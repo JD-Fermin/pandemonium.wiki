@@ -62,11 +62,14 @@ This is a joins table for keeping track of members in a server.
 |  `id`  | integer | not null, primary key |
 | `content` | text | not null |
 | `author_id` | integer | not null, indexed, foreign key |
+|`type`|direct or channel | not null, indexed, foreign key|
+|`type_id`|integer|not null, indexed, foreign key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 - `author_id` is a foreign key referencing the user that made the message
-
+- type determines if message is either a channel message or direct message
+- type id is a foreign key referring to the channel/direct_message id
 ## `channel_messages`
 This is a joins table for keeping track of channel messages.
 | column name | type     | details                        |
