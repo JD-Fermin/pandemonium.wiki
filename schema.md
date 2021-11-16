@@ -70,6 +70,7 @@ This is a joins table for keeping track of members in a server.
 - `author_id` is a foreign key referencing the user that made the message
 - type determines if message is either a channel message or direct message
 - type id is a foreign key referring to the channel/direct_message id
+- channel messages can be easily queried if type is channel
 ## `user_direct_messages`
 This is a joins table for keeping track of direct messages.
 | column name | type     | details                        |
