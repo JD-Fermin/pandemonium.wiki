@@ -1,14 +1,18 @@
-# Routes
+# Routes and Components
 ## `/login`
-+ contains createSessionForm
++ createSessionForm
 ## `/register`
-+ contains createUserForm
++ createUserForm
 ## `/app`
 + splash screen
-## `/channels/@me/:directMessageId`
-+ contains directMessagesContainer and directMessagesItem
-## `/servers/:serverId`
-## `/servers/:serverId/:channelId`
+## `/channels/@me/:conversationId`
++ ChatHeader
++ ChatBox (ConversationIndexItem)
++ ConversationIndex
+## `/servers/:serverId/:channelId` (Note: Servers should have a built in first channel called general on create)
++ MemberIndex and MemberIndexItem
++ ChannelIndex and ChannelIndexItem
++ ChatBox(channel messages )
++ ChannelHeader
 
-# Components
     
