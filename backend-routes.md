@@ -5,7 +5,7 @@
 
 ## `users`
   + GET `api/users` - return all users
-  + GET `/api/users/:id` - return specific user
+  + GET `api/users/:id` - return specific user
   + POST `api/users` - signup
   
 ## `session`
