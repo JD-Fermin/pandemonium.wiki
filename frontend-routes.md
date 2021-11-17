@@ -7,7 +7,7 @@
 + createUserForm
 ## `/app`
 + App (component that contains all other components)
-## `/channels/@me/:conversationId`
+## `/users/:userId/conversations`
 + ChatHeader
 + ChatBox (ConversationIndexItem)
 + ConversationIndex
