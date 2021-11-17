@@ -1,4 +1,7 @@
-Welcome to the pandemonium wiki!
+### Welcome to the pandemonium wiki!
+
+Pandemonium, a Discord clone, is a social media application mostly used for live chat within private groups with common interests called servers. Users can direct message each other and create their own servers and join others. 
+
 # Pandemonium Design Documents
 
 Pandemonium live
