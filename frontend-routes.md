@@ -1,15 +1,17 @@
 # Routes and Components
+## `/`
++ splash screen
 ## `/login`
 + createSessionForm
 ## `/register`
 + createUserForm
 ## `/app`
-+ splash screen
++ App (component that contains all other components)
 ## `/channels/@me/:conversationId`
 + ChatHeader
 + ChatBox (ConversationIndexItem)
 + ConversationIndex
-## `/servers/:serverId/:channelId` (Note: Servers should have a built in first channel called general on create)
+## `/servers/:serverId/channels/:channelId` (Note: Servers should have a built in first channel called general on create)
 + MemberIndex and MemberIndexItem
 + ChannelIndex and ChannelIndexItem
 + ChatBox(channel messages )
