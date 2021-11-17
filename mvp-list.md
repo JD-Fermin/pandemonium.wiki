@@ -1,7 +1,5 @@
 # MVP List
 
-Pandemonium, a Discord clone, is a social media application mostly used for live chat within private groups with common interests called servers. Users can direct message each other and create their own servers and join others. 
-
 ### 1. Hosting on Heroku (11/19/2021)
 
 ### 2. User creation, login, and guest/demo login (11/20/2021, 2 days)
