@@ -23,6 +23,6 @@
 ## Bonus
 ### Dashboard
 - Users can see the servers they have joined and the members 
-
+- Users can do group direct messages
 
 
