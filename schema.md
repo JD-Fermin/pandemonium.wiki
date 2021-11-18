@@ -71,25 +71,23 @@ This is a joins table for keeping track of members in a server.
 - type determines if message is either a channel message or direct message
 - type id is a foreign key referring to the channel/direct_message id
 - channel messages can be easily queried if type is channel
-## `user_direct_messages`
+## `user_conversations`
 This is a joins table for keeping track of direct messages.
 | column name | type     | details                        |
 |-------------|----------|--------------------------------|
 | `id` | integer | not null, primary key |
-| `message_id`    | integer  | not null, indexed, foreign key |
+| `user_id`    | integer  | not null, indexed, foreign key |
 | `conversation_id`   | integer  | not null, indexed, foreign key |
 | `created_at`  | datetime | not null                       |
 | `updated_at`  | datetime | not null                       |
 
-- `message_id` is a foreign key referencing a message
-- `channel_id` is a foreign key referencing a channel
+- `user_id` is a foreign key referencing a user
+- `conversation_id` is a foreign key referencing a conversation
 
 ## `conversations`
 
 | column name | type     | details                        |
 |-------------|----------|--------------------------------|
 | `id` | integer | not null, primary key |
-| `receiver_id`   | integer  | not null, indexed, foreign key |
 | `created_at`  | datetime | not null                       |
 | `updated_at`  | datetime | not null                       |
-- `receiver_id` is a foreign key referencing a user
