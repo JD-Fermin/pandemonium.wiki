@@ -5,7 +5,7 @@
 + createSessionForm
 ## `/register`
 + createUserForm
-## `/app`
+## `/home`
 + App (component that contains all other components)
 ## `/users/:userId/conversations`
 + ChatHeader
