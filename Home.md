@@ -4,7 +4,7 @@ Pandemonium, a Discord clone, is a social media application mostly used for live
 
 # Pandemonium Design Documents
 
-Pandemonium live
+[Pandemonium live](https://pandemonium-v01.herokuapp.com/)
 
 - [MVP List](https://github.com/JD-Fermin/pandemonium/wiki/mvp-list)
 - [Schema](https://github.com/JD-Fermin/pandemonium/wiki/schema)
